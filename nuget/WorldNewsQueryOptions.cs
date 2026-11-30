@@ -41,7 +41,7 @@ namespace APIVerve.API.WorldNews
         public string Sort { get; set; }
 
         /// <summary>
-        /// Only stories whose headlines or summaries contain every word given, in any case.
+        /// Only stories whose headlines or summaries contain every word given, in any case. Without category or edition, q searches every section feed (business, tech, crypto, sport and the rest), not only front pages.
         /// </summary>
         [JsonProperty("q")]
         public string Q { get; set; }
