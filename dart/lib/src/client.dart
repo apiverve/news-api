@@ -54,7 +54,7 @@ final _formatPatterns = {
 /// * [edition] - Only stories run by outlets based in this country: what its press is covering, in the languages it writes in. See list=editions.
 /// * [language] - Only stories in this language. Defaults to English, or with edition to the languages that edition's press writes in. Stories are never translated.
 /// * [sort] - top ranks stories by how many outlets carry them, favouring the last 12 hours; latest is newest first.
-/// * [q] - Only stories whose headlines or summaries contain every word given, in any case. [maxLength: 100]
+/// * [q] - Only stories whose headlines or summaries contain every word given, in any case. Without category or edition, q searches every section feed (business, tech, crypto, sport and the rest), not only front pages. [maxLength: 100]
 /// * [since] - Only stories published at or after this date or date-time (ISO 8601), for example 2026-10-01 or 2026-10-01T14:00:00Z. [maxLength: 30, format: datetime]
 /// * [limit] - Maximum number of stories to return: up to 10 on the free plan, 50 on paid plans. [min: 1]
 class NewsClient {
